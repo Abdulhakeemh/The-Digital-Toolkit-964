@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Digital Toolkit 964 | Digital Downloads</title>
+<meta name="description" content="Explore practical digital planners, productivity templates, AI prompt collections and easy-to-follow digital guides.">
+<style>
+:root{--ink:#17213b;--muted:#64708a;--purple:#6855dc;--line:#e8eaf2;--bg:#f7f8fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}
+header{background:linear-gradient(125deg,#111b36,#443b91);color:white;padding:46px 18px 40px}
+.wrap{max-width:1120px;margin:auto}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:800;color:#d4d0ff}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.06;max-width:720px;margin:14px 0}
+.hero-copy{max-width:680px;color:#e4e5fa;line-height:1.7}.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}.stats b{display:block;font-size:22px;color:white}.stats span{font-size:12px;color:#d2d3e9}
+main{max-width:1120px;margin:32px auto;padding:0 18px}.tools{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+input,select{background:white;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:15px;color:var(--ink)}
+input{flex:1;min-width:210px}select{min-width:170px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 20px #17213b0a}
+.cover{width:100%;aspect-ratio:1/1;object-fit:cover;background:#ececf5;display:block}
+.info{padding:14px;display:flex;flex-direction:column;flex:1}.name{font-size:15px;font-weight:750;line-height:1.4;min-height:62px}
+.price{font-weight:800;margin:12px 0;color:#2b3150}.actions{display:flex;gap:8px;margin-top:auto}
+.btn{flex:1;text-align:center;text-decoration:none;border-radius:9px;padding:10px 8px;font-size:13px;font-weight:750}
+.view{border:1px solid #dedcf7;color:var(--purple);background:white}.buy{background:var(--purple);color:white}
+.note{margin:28px 0 40px;color:var(--muted);font-size:13px;line-height:1.6}
+.empty{padding:28px;color:var(--muted);text-align:center;display:none}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.name{font-size:13px;min-height:72px}.info{padding:10px}.btn{font-size:11px;padding:9px 4px}.stats{gap:18px}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="eyebrow">✦ DIGITAL DOWNLOADS · INSTANT ACCESS</div>
+<h1>Tools to plan smarter, create better &amp; grow.</h1>
+<p class="hero-copy">Discover practical planners, productivity templates, AI prompt collections and easy-to-follow digital guides. Choose a download and complete your secure purchase through our Gumroad store.</p>
+<div class="stats"><div><b>63</b><span>Digital products</span></div><div><b>Instant</b><span>Digital delivery via Gumroad</span></div><div><b>Worldwide</b><span>Online access</span></div></div></div></header>
+<main><h2>Explore the collection</h2><p>Search the catalog or choose a category to find what you need.</p>
+<div class="tools"><input id="search" type="search" placeholder="Search products…"><select id="sort"><option value="default">Featured order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+<div id="grid" class="grid"></div><div id="empty" class="empty">No products found. Try another search.</div>
+<p class="note"><b>Secure checkout:</b> Product buttons open the original Gumroad listing. Your existing Gumroad products, prices, files and delivery settings remain on Gumroad; this website is a storefront/catalog and does not copy or modify those files.</p></main>
+<footer>© The Digital Toolkit 964</footer>
+<script>
+let products=[];
+const grid=document.getElementById('grid'), search=document.getElementById('search'), sort=document.getElementById('sort'), empty=document.getElementById('empty');
+function render(){
+ let list=products.filter(p=>p.name.toLowerCase().includes(search.value.toLowerCase()));
+ if(sort.value==='low')list.sort((a,b)=>a.price_cents-b.price_cents);
+ if(sort.value==='high')list.sort((a,b)=>b.price_cents-a.price_cents);
+ grid.innerHTML=list.map(p=>`<article class="card"><img class="cover" src="${p.image}" alt="${p.name.replace(/"/g,'&quot;')}" loading="lazy"><div class="info"><div class="name">${p.name}</div><div class="price">${p.price}</div><div class="actions"><a class="btn view" href="${p.url}" target="_blank" rel="noopener">View</a><a class="btn buy" href="${p.url}" target="_blank" rel="noopener">Buy Now</a></div></div></article>`).join('');
+ empty.style.display=list.length?'none':'block';
+}
+fetch('./products.json').then(r=>r.json()).then(data=>{products=data;render()}).catch(()=>{empty.style.display='block';empty.textContent='Products could not be loaded. Please refresh the page.'});
+search.addEventListener('input',render);sort.addEventListener('change',render);
+</script></body></html>
