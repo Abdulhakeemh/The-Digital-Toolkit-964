@@ -1,65 +1,506 @@
 [
-["One Day Expense Log PDF – Simple Daily Money Tracker",17,"lztym"],
-["Monthly Budget Planner PDF – Income & Expense Tracker Sheet",19,"zwpkzz"],
-["Daily Expense Tracker Printable – Daily Spending Log & Budget Sheet",18,"yrwujl"],
-["Monthly Expense Tracker Printable – Monthly Budget & Spending Log",17,"ngmwjh"],
-["Monthly Income Tracker Printable – Salary, Freelance & Side Hustle",17,"dblzj"],
-["Monthly Budget Planner PDF – Income & Expense Tracker Sheet",18,"sphxpf"],
-["Financial Goals Planner Printable – Savings Goals & Money Planning",19,"plvnf"],
-["Personal Finance Workbook – Budget, Savings & Future Planning",25,"nzxrp"],
-["Debt Payoff Planner – Debt Tracker & Bill Payment Organizer",19,"cqnbzl"],
-["Savings Planner Workbook – Money Saving & Financial Goals Tracker",20,"bekvoga"],
-["Expense Tracker Planner – Monthly Budget & Spending Organizer",17,"xkydw"],
-["Income Tracker Planner – Monthly Earnings & Multiple Income Sources",17,"ajfrx"],
-["30-Minute Family Meals Cookbook – Quick & Easy Dinner Recipes",19,"sfmjar"],
-["300 ChatGPT Prompts for Study, Career & Personal Growth",25,"kjsvn"],
-["ChatGPT Prompts for Beginners – Practical AI Prompt Writing Guide",17,"hmabep"],
-["Brain Dump Printable Planner – Organize Thoughts, Ideas & Tasks",15,"ssbxl"],
-["IELTS Writing Guide – Essay Structure, Grammar & Practice",25,"hgupru"],
-["Digital Planner Bundle – Daily, Weekly, Budget & Productivity Templates",25,"sluqc"],
-["17-Page Printable Planner – Daily, Weekly & Goal Planner Templates",17,"hsrlad"],
-["Notion Creator Dashboard – Content Calendar & Project Planner",22,"egcsgl"],
-["Wedding Budget Planner – Wedding Expense & Payment Tracker",17,"ewcar"],
-["Wedding Planner & Timeline – Guest List, Budget and Checklist",19,"hhnhae"],
-["Wedding Vision & Goals Planner – Printable Wedding Organizer",15,"sqaqzr"],
-["Party Planner Bundle – Budget, Guest List & Event Checklist",25,"ejjmr"],
-["Kids Birthday Party Planner – Guest List, Budget & Checklist",17,"nyebiy"],
-["Men’s Birthday Party Planner – Budget, Guest List & Checklist",17,"cpfhd"],
-["Women’s Birthday Party Planner – Budget, Guest List & Checklist",17,"bycmjz"],
-["15 Digital Product Ideas – Beginner Guide to Creating & Selling Downloads",15,"ggpobp"],
-["SEO Course for Beginners – Keyword Research & Website Optimization",22,"akenej"],
-["Make Money Online Guide – Freelancing, Digital Products & Affiliate Marketing",19,"wtpjl"],
-["ChatGPT Guide for Beginners – AI Prompts & Productivity (130 Pages)",19,"ulhles"],
-["Family Budget Planner Guide – Household Expenses, Savings & Debt",19,"oskcfo"],
-["Bride & Groom Wedding Style Guide – Bridal Fashion & Couple Looks",17,"ejmmas"],
-["30 Budget-Friendly Student Meals – Easy Recipes & Weekly Meal Plan",17,"czbvdk"],
-["Brain Training Guide – Focus, Memory Exercises & Mental Habits",19,"cqizyl"],
-["Ecommerce for Beginners – Online Store Setup & Product Guide",22,"gprtx"],
-["Pinterest Marketing for Beginners – Pinterest SEO & Traffic Guide",19,"ydyzw"],
-["Webinar Planning Guide – Presentations, Promotion & Hosting",17,"rnqme"],
-["100+ Meditation Mantras – Daily Affirmations & Mindfulness Guide",17,"jsotdw"],
-["Facebook Marketing Guide – Business Page, Content & Ads Basics",19,"prglfa"],
-["Florence Nightingale Biography – The Lady with the Lamp (Ebook)",15,"zqrnxw"],
-["ChatGPT Prompt Engineering Guide – 100+ Practical AI Prompts",22,"zjerqw"],
-["Heart Health & Healthy Living Guide – Nutrition & Wellness Basics",19,"voxzhj"],
-["Fitness Psychology Guide – Motivation, Mindset & Healthy Habits",19,"fqcmax"],
-["Acupuncture Guide for Beginners – History, Principles & Safety",19,"hscwbr"],
-["Healthy Gaming Habits Guide – Screen Time, Focus & Daily Routines",17,"otycqd"],
-["Affiliate Marketing Guide for Beginners – Niches, Traffic & Promotion",22,"yqdkht"],
-["How to Work Toward Your First $100 Online – Beginner Income Guide",19,"vkoqak"],
-["101 Happiness Habits – Gratitude, Affirmations & Positive Mindset",17,"swynba"],
-["Instagram Marketing Guide – Reels, Content Planning & Audience Growth",19,"avktr"],
-["Video Marketing Guide – YouTube SEO & Short-Form Video Strategy",22,"iogwx"],
-["Periscope Marketing History Guide – Live-Streaming Strategy Archive",15,"ywwkg"],
-["Sales Funnel Guide – Landing Pages, Lead Generation & Email Conversion",22,"xfmmh"],
-["Shopify Store Setup Guide – 106-Page Ecommerce Beginner Ebook",25,"ekxkf"],
-["Computer Science Logic Notes – Propositional & Predicate Logic (81 Pages)",25,"dfals"],
-["Alias Whispering White – Classic Western Ebook by W. C. Tuttle",15,"ktfyq"],
-["Lazy Robert; or, The Colonel’s Servant – Classic Ebook",15,"xchkds"],
-["300+ Microsoft Excel Shortcut Keys – PDF Reference Guide",19,"nvbtur"],
-["Microsoft Excel Shortcut Keys – Essential Productivity Guide",15,"xayjzn"],
-["Online Income Guide 2027 – Freelancing, Affiliate Marketing & Digital Products",22,"elylmc"],
-["Mindset to Millions – Principles for Sustainable Online Business",19,"dkpniv"],
-["Smart Guide to Making Money Online – Business & Freelance Ideas",19,"pilrnz"],
-["The Money Blueprint – Budgeting, Debt, Saving & Investing Basics",25,"ppaobin"]
+  {
+    "name": "One Day Expense Log PDF – Simple Daily Money Tracker",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "lztym",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/lztym",
+    "image": "https://public-files.gumroad.com/skvta726b75ye0c744gjb9b5z0r0"
+  },
+  {
+    "name": "Monthly Budget Planner PDF – Income & Expense Tracker Sheet",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "zwpkzz",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/zwpkzz",
+    "image": "https://public-files.gumroad.com/rst7wkr2ekmw1dqogn8hmyhduv9e"
+  },
+  {
+    "name": "Daily Expense Tracker Printable – Daily Spending Log & Budget Sheet",
+    "price_cents": 1800,
+    "price": "$18.00",
+    "permalink": "yrwujl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/yrwujl",
+    "image": "https://public-files.gumroad.com/ouzdrias3r939oekyfhwrie1junp"
+  },
+  {
+    "name": "Monthly Expense Tracker Printable – Monthly Budget & Spending Log",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "ngmwjh",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ngmwjh",
+    "image": "https://public-files.gumroad.com/4vw7liklsrktv2dlctyiej602s7o"
+  },
+  {
+    "name": "Monthly Income Tracker Printable – Salary, Freelance & Side Hustle",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "dblzj",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/dblzj",
+    "image": "https://public-files.gumroad.com/n36s9gf8nynlayoudsicwokdhw1q"
+  },
+  {
+    "name": "Monthly Budget Planner PDF – Income & Expense Tracker Sheet",
+    "price_cents": 1800,
+    "price": "$18.00",
+    "permalink": "sphxpf",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/sphxpf",
+    "image": "https://public-files.gumroad.com/nnyyedxcr4yic959al4kv2tgg0jk"
+  },
+  {
+    "name": "Financial Goals Planner Printable – Savings Goals & Money Planning",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "plvnf",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/plvnf",
+    "image": "https://public-files.gumroad.com/257g3u6zedaamahvn65h07vexaf6"
+  },
+  {
+    "name": "Personal Finance Workbook – Budget, Savings & Future Planning",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "nzxrp",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/nzxrp",
+    "image": "https://public-files.gumroad.com/v5ht369wec3ynir5zpu9ftz17ixb"
+  },
+  {
+    "name": "Debt Payoff Planner – Debt Tracker & Bill Payment Organizer",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "cqnbzl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/cqnbzl",
+    "image": "https://public-files.gumroad.com/t448l2o0etx31heobr5siqb96gsa"
+  },
+  {
+    "name": "Savings Planner Workbook – Money Saving & Financial Goals Tracker",
+    "price_cents": 2000,
+    "price": "$20.00",
+    "permalink": "bekvoga",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/bekvoga",
+    "image": "https://public-files.gumroad.com/j0pknt1c4jxwkucnw56wcspwqqmx"
+  },
+  {
+    "name": "Expense Tracker Planner – Monthly Budget & Spending Organizer",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "xkydw",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/xkydw",
+    "image": "https://public-files.gumroad.com/thvq1iun6ofd2qqv4vhn8f1tk35c"
+  },
+  {
+    "name": "Income Tracker Planner – Monthly Earnings & Multiple Income Sources",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "ajfrx",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ajfrx",
+    "image": "https://public-files.gumroad.com/v4aq1ue9qswqgjvnx3pi6raoqgpx"
+  },
+  {
+    "name": "30-Minute Family Meals Cookbook – Quick & Easy Dinner Recipes",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "sfmjar",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/sfmjar",
+    "image": "https://public-files.gumroad.com/qgczjdhlcd06hg0vwns8chilekwm"
+  },
+  {
+    "name": "300 ChatGPT Prompts for Study, Career & Personal Growth",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "kjsvn",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/kjsvn",
+    "image": "https://public-files.gumroad.com/vxgv2j0ps16i2ko4z4wzkf8j0zoi"
+  },
+  {
+    "name": "ChatGPT Prompts for Beginners – Practical AI Prompt Writing Guide",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "hmabep",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/hmabep",
+    "image": "https://public-files.gumroad.com/2do5vz3lzr17z1n06vmmm0vxvjrk"
+  },
+  {
+    "name": "Brain Dump Printable Planner – Organize Thoughts, Ideas & Tasks",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "ssbxl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ssbxl",
+    "image": "https://public-files.gumroad.com/umir2t3ecvu6ccsxlpu8cfu3xuri"
+  },
+  {
+    "name": "IELTS Writing Guide – Essay Structure, Grammar & Practice",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "hgupru",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/hgupru",
+    "image": "https://public-files.gumroad.com/q28binomc3vlkrv2mn9etbxhllbe"
+  },
+  {
+    "name": "Digital Planner Bundle – Daily, Weekly, Budget & Productivity Templates",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "sluqc",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/sluqc",
+    "image": "https://public-files.gumroad.com/ac4jdj5z1isi2w7c2btuywtgtk3u"
+  },
+  {
+    "name": "17-Page Printable Planner – Daily, Weekly & Goal Planner Templates",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "hsrlad",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/hsrlad",
+    "image": "https://public-files.gumroad.com/kelnjq4qsu07rxjm7k8nj2nlzaot"
+  },
+  {
+    "name": "Notion Creator Dashboard – Content Calendar & Project Planner",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "egcsgl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/egcsgl",
+    "image": "https://public-files.gumroad.com/knvvrbu464cytuksdtvsxjp5r1f2"
+  },
+  {
+    "name": "Wedding Budget Planner – Wedding Expense & Payment Tracker",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "ewcar",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ewcar",
+    "image": "https://public-files.gumroad.com/awcpma0yn57xj4kr7eykgbpq7fea"
+  },
+  {
+    "name": "Wedding Planner & Timeline – Guest List, Budget and Checklist",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "hhnhae",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/hhnhae",
+    "image": "https://public-files.gumroad.com/g7jtujt3m9zy95utenz7eb3y7awp"
+  },
+  {
+    "name": "Wedding Vision & Goals Planner – Printable Wedding Organizer",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "sqaqzr",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/sqaqzr",
+    "image": "https://public-files.gumroad.com/mw00i47f59s91jccl5wody88x5w4"
+  },
+  {
+    "name": "Party Planner Bundle – Budget, Guest List & Event Checklist",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "ejjmr",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ejjmr",
+    "image": "https://public-files.gumroad.com/9o4fyz1ltxx8b5ars48sgqpzlkv6"
+  },
+  {
+    "name": "Kids Birthday Party Planner – Guest List, Budget & Checklist",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "nyebiy",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/nyebiy",
+    "image": "https://public-files.gumroad.com/mwmygmfahmt2h6xsn0vlqp62m551"
+  },
+  {
+    "name": "Men’s Birthday Party Planner – Budget, Guest List & Checklist",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "cpfhd",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/cpfhd",
+    "image": "https://public-files.gumroad.com/nlklr5nrhbh0l6i8p327d5o0vf0f"
+  },
+  {
+    "name": "Women’s Birthday Party Planner – Budget, Guest List & Checklist",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "bycmjz",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/bycmjz",
+    "image": "https://public-files.gumroad.com/w0u8gx82kd2rhvk2t7wxwnyriei0"
+  },
+  {
+    "name": "15 Digital Product Ideas – Beginner Guide to Creating & Selling Downloads",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "ggpobp",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ggpobp",
+    "image": "https://public-files.gumroad.com/1lh3m15h7aqky3gshbz3xpk8dzo3"
+  },
+  {
+    "name": "SEO Course for Beginners – Keyword Research & Website Optimization",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "akenej",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/akenej",
+    "image": "https://public-files.gumroad.com/v5hkxlc2wy2gr2chuckl4kl5lzjx"
+  },
+  {
+    "name": "Make Money Online Guide – Freelancing, Digital Products & Affiliate Marketing",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "wtpjl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/wtpjl",
+    "image": "https://public-files.gumroad.com/wyyzq3km2v7dcsfiukx9i60baipu"
+  },
+  {
+    "name": "ChatGPT Guide for Beginners – AI Prompts & Productivity (130 Pages)",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "ulhles",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ulhles",
+    "image": "https://public-files.gumroad.com/si9pc5nnktfar4rwxpxvbbfni3ml"
+  },
+  {
+    "name": "Family Budget Planner Guide – Household Expenses, Savings & Debt",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "oskcfo",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/oskcfo",
+    "image": "https://public-files.gumroad.com/um03gifxxzqdl29wmetntqm6hnok"
+  },
+  {
+    "name": "Bride & Groom Wedding Style Guide – Bridal Fashion & Couple Looks",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "ejmmas",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ejmmas",
+    "image": "https://public-files.gumroad.com/9b1mh02vp8clfbr2dq51d8pifzix"
+  },
+  {
+    "name": "30 Budget-Friendly Student Meals – Easy Recipes & Weekly Meal Plan",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "czbvdk",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/czbvdk",
+    "image": "https://public-files.gumroad.com/sixbj4koecfkwcvyjlys57uvlur8"
+  },
+  {
+    "name": "Brain Training Guide – Focus, Memory Exercises & Mental Habits",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "cqizyl",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/cqizyl",
+    "image": "https://public-files.gumroad.com/kzfo2o6m0l4pglmxjbu1omzm8ynu"
+  },
+  {
+    "name": "Ecommerce for Beginners – Online Store Setup & Product Guide",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "gprtx",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/gprtx",
+    "image": "https://public-files.gumroad.com/xeigb0969vc6rliss63fz17mne79"
+  },
+  {
+    "name": "Pinterest Marketing for Beginners – Pinterest SEO & Traffic Guide",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "ydyzw",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ydyzw",
+    "image": "https://public-files.gumroad.com/ckgj8noi4j09qz5ceot181fd2tyt"
+  },
+  {
+    "name": "Webinar Planning Guide – Presentations, Promotion & Hosting",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "rnqme",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/rnqme",
+    "image": "https://public-files.gumroad.com/rw9xdpfir531t7sy6h0mbr2yg3kq"
+  },
+  {
+    "name": "100+ Meditation Mantras – Daily Affirmations & Mindfulness Guide",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "jsotdw",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/jsotdw",
+    "image": "https://public-files.gumroad.com/mm2v2rhfwna17ejy8wp15qb6sexe"
+  },
+  {
+    "name": "Facebook Marketing Guide – Business Page, Content & Ads Basics",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "prglfa",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/prglfa",
+    "image": "https://public-files.gumroad.com/20z3ywcr48hsudg0c4vjm6r4dntz"
+  },
+  {
+    "name": "Florence Nightingale Biography – The Lady with the Lamp (Ebook)",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "zqrnxw",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/zqrnxw",
+    "image": "https://public-files.gumroad.com/31uxq4ztds013fsc1ij9d8ual4qz"
+  },
+  {
+    "name": "ChatGPT Prompt Engineering Guide – 100+ Practical AI Prompts",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "zjerqw",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/zjerqw",
+    "image": "https://public-files.gumroad.com/22i9yx718j4oshpf989r48o91v7d"
+  },
+  {
+    "name": "Heart Health & Healthy Living Guide – Nutrition & Wellness Basics",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "voxzhj",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/voxzhj",
+    "image": "https://public-files.gumroad.com/abwuisabhskp31be92f1d66muq8l"
+  },
+  {
+    "name": "Fitness Psychology Guide – Motivation, Mindset & Healthy Habits",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "fqcmax",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/fqcmax",
+    "image": "https://public-files.gumroad.com/4kvh5klaagkgudcorpnj0d465ycs"
+  },
+  {
+    "name": "Acupuncture Guide for Beginners – History, Principles & Safety",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "hscwbr",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/hscwbr",
+    "image": "https://public-files.gumroad.com/tju786e1owbi89y5yvj065800eup"
+  },
+  {
+    "name": "Healthy Gaming Habits Guide – Screen Time, Focus & Daily Routines",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "otycqd",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/otycqd",
+    "image": "https://public-files.gumroad.com/9bthh556c2gtu4azkip9nnh674id"
+  },
+  {
+    "name": "Affiliate Marketing Guide for Beginners – Niches, Traffic & Promotion",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "yqdkht",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/yqdkht",
+    "image": "https://public-files.gumroad.com/paprn3ulkkjhpkhx1w9of3y5ltnv"
+  },
+  {
+    "name": "How to Work Toward Your First $100 Online – Beginner Income Guide",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "vkoqak",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/vkoqak",
+    "image": "https://public-files.gumroad.com/ikv3oy477kbyfossoj4zgca38645"
+  },
+  {
+    "name": "101 Happiness Habits – Gratitude, Affirmations & Positive Mindset",
+    "price_cents": 1700,
+    "price": "$17.00",
+    "permalink": "swynba",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/swynba",
+    "image": "https://public-files.gumroad.com/hlieosskqvuvk3c8v894ofmlmgtj"
+  },
+  {
+    "name": "Instagram Marketing Guide – Reels, Content Planning & Audience Growth",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "avktr",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/avktr",
+    "image": "https://public-files.gumroad.com/g6siv2qpnby3f6pw7d2wnoi51vl9"
+  },
+  {
+    "name": "Video Marketing Guide – YouTube SEO & Short-Form Video Strategy",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "iogwx",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/iogwx",
+    "image": "https://public-files.gumroad.com/3q3al0v4umuv7vxs8gcun4z9oa9a"
+  },
+  {
+    "name": "Periscope Marketing History Guide – Live-Streaming Strategy Archive",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "ywwkg",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ywwkg",
+    "image": "https://public-files.gumroad.com/4ihru643e0mhpxk7b3xi7ejrf1dr"
+  },
+  {
+    "name": "Sales Funnel Guide – Landing Pages, Lead Generation & Email Conversion",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "xfmmh",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/xfmmh",
+    "image": "https://public-files.gumroad.com/ejipimy5zbhnd7uc78xp6t9w1mcp"
+  },
+  {
+    "name": "Shopify Store Setup Guide – 106-Page Ecommerce Beginner Ebook",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "ekxkf",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ekxkf",
+    "image": "https://public-files.gumroad.com/7ch07i58f6kzf8j6a7bbuqktcfvw"
+  },
+  {
+    "name": "Computer Science Logic Notes – Propositional & Predicate Logic (81 Pages)",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "dfals",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/dfals",
+    "image": "https://public-files.gumroad.com/5w26suhy0465bocukrxhl2io1viw"
+  },
+  {
+    "name": "Alias Whispering White – Classic Western Ebook by W. C. Tuttle",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "ktfyq",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ktfyq",
+    "image": "https://public-files.gumroad.com/3ninj8k8mols2ji8unkpz6u5c0cc"
+  },
+  {
+    "name": "Lazy Robert; or, The Colonel’s Servant – Classic Ebook",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "xchkds",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/xchkds",
+    "image": "https://public-files.gumroad.com/8t3lytmnj9ma6zo6wfh9ugrypu26"
+  },
+  {
+    "name": "300+ Microsoft Excel Shortcut Keys – PDF Reference Guide",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "nvbtur",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/nvbtur",
+    "image": "https://public-files.gumroad.com/iy1bqe6680e3af7p09ww1l7d9cmv"
+  },
+  {
+    "name": "Microsoft Excel Shortcut Keys – Essential Productivity Guide",
+    "price_cents": 1500,
+    "price": "$15.00",
+    "permalink": "xayjzn",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/xayjzn",
+    "image": "https://public-files.gumroad.com/636gb7q9yu3kqv4m2qypb4ztnokq"
+  },
+  {
+    "name": "Online Income Guide 2027 – Freelancing, Affiliate Marketing & Digital Products",
+    "price_cents": 2200,
+    "price": "$22.00",
+    "permalink": "elylmc",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/elylmc",
+    "image": "https://public-files.gumroad.com/7x7j3ml3l1zihm2pcbi5sc6bdswg"
+  },
+  {
+    "name": "Mindset to Millions – Principles for Sustainable Online Business",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "dkpniv",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/dkpniv",
+    "image": "https://public-files.gumroad.com/5cvv3loatbgi8x8huzb4vz9zz043"
+  },
+  {
+    "name": "Smart Guide to Making Money Online – Business & Freelance Ideas",
+    "price_cents": 1900,
+    "price": "$19.00",
+    "permalink": "pilrnz",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/pilrnz",
+    "image": "https://public-files.gumroad.com/s1j3rag6kyhc1torojmw0viz6aow"
+  },
+  {
+    "name": "The Money Blueprint – Budgeting, Debt, Saving & Investing Basics",
+    "price_cents": 2500,
+    "price": "$25.00",
+    "permalink": "ppaobin",
+    "url": "https://thedigitaltoolkit964.gumroad.com/l/ppaobin",
+    "image": "https://public-files.gumroad.com/rfoy7450fscefqk5wsj14dvb8owg"
+  }
 ]

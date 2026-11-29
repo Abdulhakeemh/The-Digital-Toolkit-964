@@ -1,0 +1,1 @@
+یہ اپ ڈیٹ تمام 63 پروڈکٹس پر وہی Gumroad کور تصاویر دکھائے گی۔ GitHub Repository میں index.html اور products.json دونوں نئی فائلوں سے Replace/Upload کریں، پھر Commit changes دبائیں۔ Gumroad کی قیمتیں، فائلیں یا پروڈکٹس تبدیل نہیں ہوں گے۔
